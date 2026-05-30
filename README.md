@@ -1,0 +1,1 @@
+# GaleriDigital.SMPN6Manokwari
